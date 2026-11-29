@@ -1,0 +1,108 @@
+/* Rivera Budget — warm cream paper, deep green ink, big readable type. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #faf7f0;
+  color: #1c2b21;
+  font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: #1e7a4c; }
+a:hover { text-decoration-thickness: 2px; }
+h1 { font-size: 38px; line-height: 1.1; margin: 8px 0 12px; letter-spacing: -0.5px; }
+h2 { font-size: 24px; margin: 0 0 10px; }
+h3 { font-size: 19px; margin: 0 0 4px; }
+p { margin: 0 0 12px; }
+.muted { color: #5b6b60; }
+.lede { font-size: 19px; max-width: 62ch; }
+.kicker { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #1e7a4c; margin: 0; }
+.big { font-size: 26px; font-weight: 700; }
+.big span { font-size: 17px; font-weight: 400; color: #5b6b60; }
+
+.site-header {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px;
+  padding: 16px 24px; background: #14532d; color: #fff;
+}
+.brand { color: #fff; font-size: 24px; font-weight: 800; text-decoration: none; letter-spacing: -0.5px; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.site-header nav a { color: #d1fae5; font-size: 17px; font-weight: 600; text-decoration: none; padding: 6px 2px; }
+.site-header nav a.active { color: #fff; border-bottom: 3px solid #fbbf24; }
+.site-header nav a:hover { color: #fff; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 24px 20px 40px; }
+.hero { padding: 12px 0 20px; }
+.hero.slim { padding-bottom: 8px; }
+.card {
+  background: #fff; border: 1px solid #e5ddd0; border-radius: 14px;
+  padding: 22px 24px; margin: 18px 0; box-shadow: 0 1px 3px rgba(28, 43, 33, 0.08);
+}
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 18px; }
+.stat { background: #fff; border: 1px solid #e5ddd0; border-radius: 12px; padding: 16px; }
+.stat span { display: block; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: #5b6b60; }
+.stat strong { display: block; font-size: 32px; line-height: 1.15; margin: 4px 0; }
+.stat em { font-style: normal; color: #5b6b60; font-size: 15px; }
+
+.bar-row { margin: 14px 0; }
+.bar-top { display: flex; justify-content: space-between; gap: 12px; font-size: 16px; }
+.bar-track { height: 14px; background: #eef0e9; border-radius: 99px; overflow: hidden; margin: 6px 0 4px; }
+.bar-fill { height: 100%; border-radius: 99px; }
+.bar-sub { font-size: 14px; color: #5b6b60; }
+.donut-wrap { display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center; }
+.donut { width: 240px; height: 240px; }
+.donut-big { font-size: 7px; font-weight: 800; fill: #1c2b21; text-anchor: middle; }
+.donut-small { font-size: 3.4px; fill: #5b6b60; text-anchor: middle; }
+.legend { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px 20px; }
+.legend li { font-size: 16px; }
+.dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; }
+.pill { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 99px; margin-left: 8px; }
+.pill.ok { background: #dcfce7; color: #166534; }
+.pill.warn { background: #fef3c7; color: #92400e; }
+.pill.bad { background: #fee2e2; color: #991b1b; }
+.budget-row { border-top: 1px solid #eee7da; padding: 16px 0; }
+.budget-row:first-of-type { border-top: 0; }
+.budget-numbers { font-size: 18px; margin: 4px 0; }
+.mini-link { font-size: 15px; }
+.tips ol { margin: 0; padding-left: 22px; }
+.tips li { margin-bottom: 10px; font-size: 17px; }
+.goal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0; }
+.goal-card { background: #fff; border: 1px solid #e5ddd0; border-radius: 14px; padding: 20px 22px; }
+
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: end; }
+.form-grid label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+input, select { font: inherit; padding: 10px 12px; border: 1.5px solid #cbd5ce; border-radius: 8px; background: #fff; color: #1c2b21; width: 100%; }
+input:focus, select:focus { outline: 3px solid #a7d8bd; border-color: #1e7a4c; }
+.btn {
+  font: inherit; font-weight: 700; color: #fff; background: #1e7a4c; border: 0;
+  border-radius: 10px; padding: 12px 20px; cursor: pointer;
+}
+.btn:hover { background: #166534; }
+.btn.small { padding: 9px 16px; margin-top: 8px; }
+button[data-edit], button[data-del] { font: inherit; font-size: 14px; padding: 5px 10px; border-radius: 7px; border: 1.5px solid #cbd5ce; background: #fff; cursor: pointer; }
+button[data-del] { color: #991b1b; border-color: #fecaca; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #eee7da; vertical-align: top; }
+th { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: #5b6b60; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.filter-label { font-weight: 600; }
+.calc-result { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 10px; padding: 16px 18px; margin-top: 16px; }
+.site-footer { max-width: 1080px; margin: 0 auto; padding: 0 20px 36px; color: #5b6b60; font-size: 15px; }
+.site-footer a { color: #1e7a4c; }
+#reset-data { font: inherit; font-size: 14px; padding: 4px 10px; border-radius: 7px; border: 1.5px solid #cbd5ce; background: #fff; cursor: pointer; }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  h1 { font-size: 30px; }
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+  .donut-wrap { grid-template-columns: 1fr; }
+  .donut { width: 200px; height: 200px; margin: 0 auto; }
+  .legend { grid-template-columns: 1fr; }
+  .goal-grid { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr; }
+  .site-header { padding: 14px 16px; }
+  main { padding: 16px 14px 32px; }
+  .card { padding: 18px; }
+}
+
+/* Donut centre text must fit inside the hole: $3,247 at 5.2 units fits, $3,247.39 at 7 did not. */
+.donut-big { font-size: 5.2px; }
+.donut-small { font-size: 3px; }
